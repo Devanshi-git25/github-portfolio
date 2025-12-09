@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devanshi Patel | Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background: radial-gradient(circle at top, #1b264f, #0a0f24);
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        /* ---------------------- STARRY SKY ---------------------- */
+        .stars, .stars2, .stars3 {
+            position: absolute;
+            width: 2px;
+            height: 2px;
+            background: transparent;
+            top: 0;
+            left: 0;
+        }
+
+        .stars {
+            box-shadow:
+                50px 80px #ffffff, 120px 200px #a7c7ff, 300px 150px #ffc0cb,
+                500px 90px #ffff99, 700px 230px #ffffff, 900px 40px #a7c7ff,
+                1100px 120px #ffc0cb, 1300px 210px #ffff99,
+                200px 300px #ffffff, 400px 260px #a7c7ff,
+                650px 350px #ffc0cb, 850px 310px #ffff99,
+                150px 500px #ffc0cb, 350px 520px #ffffcc,
+                900px 470px #add8e6;
+            animation: twinkle 3s infinite alternate;
+        }
+
+        .stars2 {
+            box-shadow:
+                80px 160px #ffffcc, 150px 330px #ffb6c1, 250px 400px #add8e6,
+                450px 380px #ffffff, 600px 290px #ffc0cb, 780px 420px #ffff99,
+                1000px 200px #ffffff, 1200px 390px #a7c7ff,
+                200px 600px #ffc0cb, 500px 650px #ffffff,
+                850px 730px #ffff99;
+            animation: twinkle2 4s infinite alternate;
+        }
+
+        .stars3 {
+            box-shadow:
+                90px 500px #ffc0cb, 200px 530px #ffffff, 400px 580px #add8e6,
+                700px 550px #ffff99, 950px 610px #ffffff, 1150px 590px #ffb6c1,
+                300px 700px #ffc0cb, 600px 760px #add8e6,
+                1000px 800px #ffff99;
+            animation: twinkle3 5s infinite alternate;
+        }
+
+        /* Twinkle animations */
+        @keyframes twinkle {
+            from { opacity: 0.4; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1.2); }
+        }
+        @keyframes twinkle2 {
+            from { opacity: 0.2; transform: scale(1); }
+            to { opacity: 0.9; transform: scale(1.4); }
+        }
+        @keyframes twinkle3 {
+            from { opacity: 0.3; transform: scale(0.8); }
+            to { opacity: 1; transform: scale(1.1); }
+        }
+
+        /* ---------------------- PAGE STYLING ---------------------- */
+        header {
+            text-align: center;
+            padding: 120px 20px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.85;
+        }
+
+        .section {
+            padding: 50px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 25px;
+            color: #a7c7ff;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 14px;
+            backdrop-filter: blur(6px);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .skill-list span {
+            padding: 8px 15px;
+            background: rgba(255,255,255,0.12);
+            border-radius: 20px;
+            margin: 5px;
+            display: inline-block;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- COLORFUL STARFIELD -->
+<div class="stars"></div>
+<div class="stars2"></div>
+<div class="stars3"></div>
+
+<!-- HEADER -->
+<header>
+    <h1>Hi, I'm <span style="color:#cddfff">Devanshi Patel</span> 🌟</h1>
+    <p>A BTech CSE student who loves exploring the world of technology.  
+       I'm learning C, HTML, and CSS — and excited to build beautiful things step by step.</p>
+</header>
+
+<!-- ABOUT -->
+<section class="section">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            I’m curious, creative, and always ready to explore new concepts in tech.  
+            Right now, I’m strengthening my foundation in programming and web development.  
+            My goal is to keep growing, keep learning, and eventually build real-world projects
+            that make an impact.
+        </p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section">
+    <h2>Skills</h2>
+    <div class="card skill-list">
+        <span>C Programming</span>
+        <span>HTML (Learning)</span>
+        <span>CSS (Learning)</span>
+        <span>Logic Building</span>
+        <span>Eagerness to Learn</span>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section">
+    <h2>Contact</h2>
+    <div class="card">
+        <p>Email: <strong>devanshi1712p@gmail.com</strong></p>
+        <p>GitHub: <strong>https://github.com/Devanshi-git25</strong></p>
+       
+    </div>
+</section>
+
+<footer>
+    © 2025 Devanshi Patel — Ready for the adventure!! 
+</footer>
+
+</body>
+</html>
